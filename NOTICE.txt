@@ -1,0 +1,8 @@
+This build is based on GymMane by InlitX — https://github.com/InlitX/GymMane
+Based on GymMane by InlitX
+
+GPL-3.0-only, with the attribution term under section 7(b) in ADDITIONAL_TERMS.md.
+Exercise art: Workout Guide by Bryl Lim and Everkinetic, CC BY-SA 4.0.
+Fonts and third-party attribution: see CREDITS.md.
+
+Before publication, add the public source URL of this fork here and in the store listing.
